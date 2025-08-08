@@ -1,0 +1,7 @@
+# .gitignore
+
+# Dependensi
+/node_modules
+
+# File Environment 
+.env
